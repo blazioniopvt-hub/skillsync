@@ -1,0 +1,22 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", ".next/**", "build/**", "packages/*/dist/**", "apps/*/dist/**", "apps/*/.next/**"]
+    },
+    "lint": {},
+    "test": {
+      "outputs": ["coverage/**"],
+      "dependsOn": []
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "db:generate": {},
+    "db:push": {},
+    "db:studio": {}
+  },
+  "globalDependencies": [".env*"]
+}
