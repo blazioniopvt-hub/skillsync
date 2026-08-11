@@ -1,0 +1,13 @@
+{
+  "name": "ai_extraction",
+  "applied": 0,
+  "rolled_back": 0,
+  "applied_steps_count": 1,
+  "steps": [
+    {
+      "name": "ai_extraction",
+      "file_name": "migration.sql"
+    }
+  ],
+  "datamodel_steps": 1
+}

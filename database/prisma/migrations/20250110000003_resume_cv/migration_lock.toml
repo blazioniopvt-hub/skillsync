@@ -1,0 +1,13 @@
+{
+  "name": "resume_cv",
+  "applied": 0,
+  "rolled_back": 0,
+  "applied_steps_count": 1,
+  "steps": [
+    {
+      "name": "resume_cv",
+      "file_name": "migration.sql"
+    }
+  ],
+  "datamodel_steps": 1
+}
